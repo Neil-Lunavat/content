@@ -11,7 +11,7 @@ export default defineConfig({
   output: 'static',
   adapter: cloudflare(),
   integrations: [
-    sitemap({ filter: (page) => !page.includes("/logs/write") }),
+    sitemap({ filter: (page) => !page.includes("/logs/write") && !page.includes("/front") }),
     mdx(),
   ],
   vite: {

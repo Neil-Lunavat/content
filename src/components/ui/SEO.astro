@@ -26,12 +26,11 @@ const {
   pubDate,
 } = Astro.props;
 
-const siteUrl = Astro.site?.toString().replace(/\/$/, "") ?? "";
-
 // Built from the path, never Astro.url.href: including the query string would
 // give ?utm_source=x a different canonical than the clean URL, which is the
 // exact duplication canonicals exist to prevent.
-const canonicalUrl = canonical ?? `${siteUrl}${Astro.url.pathname}`;
+const canonicalUrl = canonical ?? new URL(Astro.url.pathname, Astro.site).href;
+const siteUrl = new URL(canonicalUrl).origin;
 
 const fullOgImage = ogImage.startsWith("http") ? ogImage : `${siteUrl}${ogImage}`;
 
@@ -48,7 +47,7 @@ const person = {
 };
 
 const isArticle = pageType === "article";
-const isHome = Astro.url.pathname === "/";
+const isHome = new URL(canonicalUrl).pathname === "/";
 
 const structuredData = isArticle
   ? {

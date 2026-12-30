@@ -1,8 +1,0 @@
-/content https://blog.neillunavat.com/content/ 301
-/content/* https://blog.neillunavat.com/content/:splat 301
-/logs https://blog.neillunavat.com/logs 301
-/logs/* https://blog.neillunavat.com/logs/:splat 301
-/assets/* https://blog.neillunavat.com/assets/:splat 301
-/rss.xml https://blog.neillunavat.com/rss.xml 301
-/sitemap.xml https://blog.neillunavat.com/sitemap.xml 301
-/sitemap-index.xml https://blog.neillunavat.com/sitemap-index.xml 301

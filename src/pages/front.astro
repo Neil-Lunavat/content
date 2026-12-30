@@ -1,0 +1,45 @@
+---
+// neillunavat.com. A Cloudflare rewrite rule serves this page at "/" on that
+// host; the rest of this project is blog.neillunavat.com.
+import BaseLayout from "../layouts/BaseLayout.astro";
+import GradientText from "../components/ui/GradientText.astro";
+
+const blog = "https://blog.neillunavat.com";
+---
+
+<BaseLayout
+  title="Neil Lunavat | Custom automation software"
+  description="I build custom automation software for businesses, to help them scale."
+  canonical="https://neillunavat.com/"
+  bodyClass="bg-black"
+  blogLink={{ label: "Blog", href: blog }}
+>
+  <div class="bg-black text-white">
+
+    <section class="min-h-screen flex flex-col justify-center px-6 md:px-12 py-28">
+      <div class="max-w-3xl mx-auto">
+
+        <h1 class="text-4xl md:text-5xl mb-10" style="font-family: var(--font-serif);">
+          Hi, I'm Neil.
+        </h1>
+
+        <p class="text-lg md:text-xl text-zinc-300 leading-relaxed mb-12">
+          I build custom automation software for businesses, to help them scale.<br />
+          The work your team repeats by hand every day, done by software made for the way you work.
+        </p>
+
+        <a
+          href={blog}
+          class="inline-flex items-center justify-center px-6 py-2 border border-zinc-700 rounded-md text-sm uppercase tracking-wider bg-black/40 backdrop-blur-sm hover:bg-black/60 transition-all duration-200"
+          style="font-family: var(--font-sans);"
+        >
+          <GradientText colors={["#8DE5FF", "#A0B8FF", "#BFA0FF", "#8DE5FF"]} animationSpeed={3}>
+            Read my blog
+          </GradientText>
+        </a>
+
+      </div>
+    </section>
+
+  </div>
+</BaseLayout>
