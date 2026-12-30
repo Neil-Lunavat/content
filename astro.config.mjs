@@ -5,7 +5,7 @@ import mdx from '@astrojs/mdx';
 import cloudflare from '@astrojs/cloudflare';
 
 export default defineConfig({
-  site: 'https://neillunavat.com',
+  site: 'https://blog.neillunavat.com',
   // Pages stay prerendered by default; the /logs routes opt in to SSR
   // individually with `export const prerender = false`.
   output: 'static',

@@ -9,7 +9,7 @@ import type { APIRoute } from "astro";
  *   sitemap-logs.xml  /logs/N pages, which are SSR and so unknown at build time
  */
 export const GET: APIRoute = ({ site }) => {
-  const base = (site?.toString() ?? "https://neillunavat.com/").replace(/\/$/, "");
+  const base = (site?.toString() ?? "https://blog.neillunavat.com/").replace(/\/$/, "");
 
   const children = ["/sitemap-0.xml", "/sitemap-logs.xml"];
 

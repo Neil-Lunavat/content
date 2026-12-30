@@ -6,7 +6,7 @@ import { readLogs } from "../lib/sheets";
 export const prerender = false;
 
 export const GET: APIRoute = async ({ site, locals }) => {
-  const base = (site?.toString() ?? "https://neillunavat.com/").replace(/\/$/, "");
+  const base = (site?.toString() ?? "https://blog.neillunavat.com/").replace(/\/$/, "");
 
   let entries: { loc: string; lastmod: string }[] = [];
 
